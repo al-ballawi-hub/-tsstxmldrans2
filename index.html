@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- شريط التنقل -->
+    <nav class="navbar">
+        <div class="logo">My Portfolio</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><button id="theme-toggle">🌙 Dark Mode</button></li>
+        </ul>
+    </nav>
+
+    <!-- قسم الترحيب -->
+    <section id="home" class="section home-section">
+        <h1 id="welcome-text">Welcome...</h1>
+        <p>Software Engineering Student | Web Developer</p>
+    </section>
+
+    <!-- قسم عني -->
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <div class="about-content">
+            <p id="about-bio">Loading...</p>
+            <br>
+            <ul>
+                <li><strong>Email:</strong> <span id="about-email"></span></li>
+                <li><strong>Phone:</strong> <span id="about-phone"></span></li>
+                <li><strong>Location:</strong> <span id="about-location"></span></li>
+                <li><strong>LinkedIn:</strong> <span id="about-linkedin"></span></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- قسم المهارات -->
+    <section id="skills" class="section bg-light">
+        <h2>My Skills</h2>
+        <div class="skills-grid" id="skills-container">
+            <!-- سيتم حقن المهارات هنا بواسطة الجافاسكريبت -->
+        </div>
+    </section>
+
+    <!-- قسم المشاريع -->
+    <section id="projects" class="section">
+        <h2>My Projects</h2>
+        <div class="projects-grid" id="projects-container">
+            <!-- سيتم حقن المشاريع هنا بواسطة الجافاسكريبت -->
+        </div>
+    </section>
+
+    <!-- نموذج التواصل (يرسل البيانات إلى process.php) -->
+    <section id="contact" class="section bg-light">
+        <h2>Contact Me</h2>
+        <form action="process.php" method="POST" class="contact-form">
+            <div class="form-group">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 <span id="footer-name"></span>. All rights reserved.</p>
+    </footer>
+
+    <!-- ربط ملف الجافاسكريبت -->
+    <script src="script.js"></script>
+</body>
+</html>
